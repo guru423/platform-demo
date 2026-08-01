@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: platform-demo
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: platform-demo
